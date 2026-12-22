@@ -2,6 +2,14 @@
 
 ESP32 + MCP2515 firmware with a web UI for an Emerson/Vertiv R48-2000R rectifier.
 
+![Web UI](docs/screenshot.png)
+
+<details><summary>Dark theme</summary>
+
+![Web UI, dark theme](docs/screenshot-dark.png)
+
+</details>
+
 ## Hardware
 
 ESP32-DevKitC (WROOM-32), MCP2515 module (8 MHz crystal), CAN at 125 kbps.
